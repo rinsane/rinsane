@@ -22,8 +22,8 @@
 
 <div align="center">
 
-I like to read about **Fighter Jets**, love playing **Football**, **Guitar**, and love **Working Out**!
-I thrive on **Music**! Check out my [Last.fm](https://last.fm/user/rinsane) below :)
+I like to read about **Fighter Jets**, love playing **Football** and **Guitar**.
+I thrive on **Music**! Check out my [Last.fm](https://last.fm/user/rinsane) below.
 
 My alt profiles: [rishabhraj-hs](https://github.com/rishabhraj-hs) | [rishabhraj96](https://github.com/rishabhraj96)
 
